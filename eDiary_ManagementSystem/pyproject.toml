@@ -1,0 +1,21 @@
+[project]
+name = "diary-system"
+version = "1.0.0"
+description = "一个由 Zachary 个人研发的高性能私有电子日记与笔记管理系统。"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django>=3.1,<4.0"
+]
+
+[tool.poetry]
+name = "diary-system"
+version = "1.0.0"
+description = "一个由 Zachary 个人研发的高性能私有电子日记与笔记管理系统。"
+authors = ["Zachary"]
+
+[scripts]
+start = "python diary_runner.py runserver"
